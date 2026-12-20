@@ -1,2 +1,2 @@
-# kaizen-android-
-A Progressive Overload App for GYM Nerds.
+# kaizen-android-App
+
